@@ -10,11 +10,11 @@
         "projectUniqueName": "/workspaces/zensar27/Demos/Web/RetailWebAPI/RetailWebAPI.csproj",
         "projectName": "RetailWebAPI",
         "projectPath": "/workspaces/zensar27/Demos/Web/RetailWebAPI/RetailWebAPI.csproj",
-        "packagesPath": "/home/codespace/.nuget/packages/",
+        "packagesPath": "/home/vscode/.nuget/packages/",
         "outputPath": "/workspaces/zensar27/Demos/Web/RetailWebAPI/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/codespace/.nuget/NuGet/NuGet.Config"
+          "/home/vscode/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"

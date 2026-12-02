@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RetailWebAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a151667db2e33a29b2fdfc3c5f530e36e785cff4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7af736ced9c198ef8621f2138e120475ce69972c")]
 [assembly: System.Reflection.AssemblyProductAttribute("RetailWebAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RetailWebAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

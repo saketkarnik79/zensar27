@@ -2853,7 +2853,7 @@
     ]
   },
   "packageFolders": {
-    "/home/codespace/.nuget/packages/": {}
+    "/home/vscode/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
@@ -2861,11 +2861,11 @@
       "projectUniqueName": "/workspaces/zensar27/Demos/Web/RetailDBFirst/RetailDBFirst.csproj",
       "projectName": "RetailDBFirst",
       "projectPath": "/workspaces/zensar27/Demos/Web/RetailDBFirst/RetailDBFirst.csproj",
-      "packagesPath": "/home/codespace/.nuget/packages/",
+      "packagesPath": "/home/vscode/.nuget/packages/",
       "outputPath": "/workspaces/zensar27/Demos/Web/RetailDBFirst/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/codespace/.nuget/NuGet/NuGet.Config"
+        "/home/vscode/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"

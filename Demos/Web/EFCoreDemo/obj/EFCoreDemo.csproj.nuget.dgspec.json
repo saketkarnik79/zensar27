@@ -10,11 +10,11 @@
         "projectUniqueName": "/workspaces/zensar27/Demos/Web/EFCoreDemo/EFCoreDemo.csproj",
         "projectName": "EFCoreDemo",
         "projectPath": "/workspaces/zensar27/Demos/Web/EFCoreDemo/EFCoreDemo.csproj",
-        "packagesPath": "/home/codespace/.nuget/packages/",
+        "packagesPath": "/home/vscode/.nuget/packages/",
         "outputPath": "/workspaces/zensar27/Demos/Web/EFCoreDemo/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/codespace/.nuget/NuGet/NuGet.Config"
+          "/home/vscode/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
