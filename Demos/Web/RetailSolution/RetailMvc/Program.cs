@@ -3,6 +3,8 @@ using RetailMvc.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddApplicationInsightsTelemetry();
+builder.Services.AddHealthChecks();
 builder.Services.AddControllersWithViews();
 builder.Services.AddSingleton<IProductService, ProductService>();
 builder.Services.AddScoped<DiscountService>();
@@ -24,10 +26,10 @@ app.UseAuthorization();
 
 app.MapStaticAssets();
 
+app.MapHealthChecks("/health");
+
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
-
-
 app.Run();

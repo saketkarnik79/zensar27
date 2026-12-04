@@ -1,8 +1,85 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Retail Management System";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-5">
+
+    <div class="p-4 bg-success text-white rounded">
+        <h1>@ViewBag.StoreName</h1>
+        <p>@ViewBag.WelcomeMessage</p>
+    </div>
+    <div class="alert alert-success mt-4">
+
+        <h4>What's New in Version 2.0</h4>
+
+        <ul>
+            <li>Improved application dashboard</li>
+            <li>Enhanced application monitoring</li>
+            <li>Improved retail management experience</li>
+            <li>Staging deployment support</li>
+        </ul>
+
+    </div>
+
+    <div class="card mt-4">
+
+        <div class="card-header">
+            Application Information
+        </div>
+
+        <div class="card-body">
+
+            <p>
+                <strong>Version:</strong>
+                @ViewBag.Version
+            </p>
+
+            <p>
+                <strong>Environment:</strong>
+                @ViewBag.EnvironmentName
+            </p>
+
+            <p style="overflow-wrap:anywhere">
+                <strong>Instance ID:</strong>
+                @ViewBag.InstanceId
+            </p>
+
+            <p>
+                <strong>Server Time (UTC):</strong>
+                @ViewBag.ServerTime
+            </p>
+
+             <p>
+                <strong>Db Connection String:</strong>
+                @ViewBag.DbConnectionString
+            </p>
+
+
+        </div>
+
+    </div>
+
+    <div class="mt-4">
+
+        <a href="/Home/Status"
+           class="btn btn-primary">
+            Application Status
+        </a>
+
+        <a href="/Home/TestLog"
+           class="btn btn-warning">
+            Generate Logs
+        </a>
+
+        <a href="/Home/TestError"
+           class="btn btn-danger">
+            Generate Error
+        </a>
+
+        <a href="/health"
+           class="btn btn-success">
+            Health Check
+        </a>
+
+    </div>
 </div>
