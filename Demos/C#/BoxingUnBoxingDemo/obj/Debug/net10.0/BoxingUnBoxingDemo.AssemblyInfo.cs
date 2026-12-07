@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BoxingUnBoxingDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7af736ced9c198ef8621f2138e120475ce69972c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("BoxingUnBoxingDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BoxingUnBoxingDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,49 +1,101 @@
+
 {
-    "name": "ASP.NET Core Docker Deployment Lab",
+  "name": "Azure Functions CSharp Lab - .NET 10.0.403",
 
-    "image": "mcr.microsoft.com/devcontainers/dotnet:2-10.0",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
 
-    "features": {
-        "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  "features": {
+    "ghcr.io/devcontainers/features/dotnet:2": {
+      "version": "10.0.403"
     },
-
-    "forwardPorts": [
-        5000,
-        5001,
-        5002,
-        8080,
-        8081,
-        8082
-    ],
-
-    "portsAttributes": {
-        "5000": {
-            "label": "Native Kestrel HTTP"
-        },
-        "5001": {
-            "label": "Native Kestrel HTTPS"
-        },
-        "5002": {
-            "label": "Self-Contained Deployment"
-        },
-        "8080": {
-            "label": "Docker Deployment"
-        },
-        "8081": {
-            "label": "Multi-Stage Docker Deployment"
-        },
-        "8082": {
-            "label": "Nginx Reverse Proxy"
-        }
+    "ghcr.io/devcontainers/features/node:2": {
+      "version": "lts"
     },
+    "ghcr.io/devcontainers/features/azure-cli:1": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/git:1": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/git-lfs:1": {}
+  },
 
-    "customizations": {
-        "vscode": {
-            "extensions": [
-                "ms-dotnettools.csharp",
-                "ms-dotnettools.csdevkit",
-                "ms-azuretools.vscode-containers"
-            ]
-        }
+  "forwardPorts": [
+    5000,
+    5001,
+    5002,
+    7071,
+    8080,
+    8081,
+    8082,
+    10000,
+    10001,
+    10002
+  ],
+
+  "portsAttributes": {
+    "5000": {
+      "label": "ASP.NET Core HTTP"
+    },
+    "5001": {
+      "label": "ASP.NET Core HTTPS",
+      "protocol": "https"
+    },
+    "5002": {
+      "label": "ASP.NET Core Application"
+    },
+    "7071": {
+      "label": "Azure Functions",
+      "onAutoForward": "notify"
+    },
+    "8080": {
+      "label": "Web Application"
+    },
+    "8081": {
+      "label": "Web API"
+    },
+    "8082": {
+      "label": "Additional Web Application"
+    },
+    "10000": {
+      "label": "Azurite Blob Storage",
+      "onAutoForward": "silent"
+    },
+    "10001": {
+      "label": "Azurite Queue Storage",
+      "onAutoForward": "silent"
+    },
+    "10002": {
+      "label": "Azurite Table Storage",
+      "onAutoForward": "silent"
     }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp",
+        "ms-dotnettools.csdevkit",
+        "ms-dotnettools.vscode-dotnet-runtime",
+        "ms-azuretools.vscode-azurefunctions",
+        "ms-azuretools.vscode-azureresourcegroups",
+        "ms-azuretools.vscode-azurestorage",
+        "ms-azuretools.vscode-azureappservice",
+        "Azurite.azurite",
+        "humao.rest-client",
+        "ms-vscode.azurecli",
+        "eamodio.gitlens"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "editor.formatOnSave": true,
+        "azureFunctions.projectLanguage": "C#",
+        "azureFunctions.projectRuntime": "~4"
+      }
+    }
+  },
+
+  "postCreateCommand": "sudo $(which npm) install -g --prefix /usr/local azure-functions-core-tools@4 azurite@latest && dotnet --list-sdks && node --version && npm --version && func --version && azurite --version && az --version",
+
+  "remoteUser": "vscode"
 }
