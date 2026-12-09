@@ -1,0 +1,3 @@
+Welcome to Azure Functions.
+This file is processed automatically.
+Blob Trigger demonstration using C#.
