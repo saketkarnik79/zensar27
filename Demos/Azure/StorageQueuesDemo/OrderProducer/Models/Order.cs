@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace OrderProducer.Models
+{
+    public class Order
+    {
+        public string OrderId { get; set; } = string.Empty;
+
+        public string CustomerName { get; set; } = string.Empty;
+
+        public string ProductName { get; set; } = string.Empty;
+
+        public int Quantity { get; set; }
+
+        public decimal TotalAmount { get; set; }
+
+        public DateTime OrderDate { get; set; }
+    }
+}

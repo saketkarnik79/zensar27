@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="QueueConsumer/QueueConsumer.csproj" />
+  <Project Path="QueueProducer/QueueProducer.csproj" />
+  <Project Path="ServiceBusDemo.Models/ServiceBusDemo.Models.csproj" />
+  <Project Path="TopicPublisher/TopicPublisher.csproj" />
+  <Project Path="TopicSubscriber/TopicSubscriber.csproj" />
+</Solution>

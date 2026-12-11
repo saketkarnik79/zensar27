@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EventConsumer/EventConsumer.csproj" />
+  <Project Path="EventProducer/EventProducer.csproj" />
+</Solution>

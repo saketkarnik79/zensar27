@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OrderPublisher/OrderPublisher.csproj" />
+  <Project Path="OrderSubscriber/OrderSubscriber.csproj" />
+</Solution>

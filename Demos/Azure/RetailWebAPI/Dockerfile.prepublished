@@ -1,0 +1,17 @@
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+
+WORKDIR /app
+
+COPY published/fdd/ .
+
+ENV ASPNETCORE_ENVIRONMENT=Production
+
+ENV ASPNETCORE_HTTP_PORTS=8080
+
+ENV DeploymentType=Docker
+
+EXPOSE 8080
+
+USER $APP_UID
+
+ENTRYPOINT ["dotnet", "RetailWebAPI.dll"]

@@ -1,0 +1,11 @@
+.git
+.devcontainer
+RetailMvcApp
+artifacts
+published/scd
+published/singlefile
+**/*.pfx
+**/*.pem
+**/*.key
+**/*.log
+.env
